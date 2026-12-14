@@ -29,4 +29,10 @@ bin/
 ### Mac OS ###
 .DS_Store
 
+### Java ###
+*.class
+*.jar
+hs_err_pid*
+replay_pid*
+
 .idea
